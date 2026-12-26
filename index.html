@@ -1,0 +1,731 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="AZTEC builds bold websites, interactive web applications, APIs and digital products.">
+    <meta name="theme-color" content="#090909">
+
+    <title>AZTEC — Your Idea. My Code.</title>
+
+    <!-- Font preconnections -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+
+    <!-- Font Awesome: load only once -->
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" type="image/svg+xml" href="aztec.svg">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+
+            <a href="#home" class="logo">AZTEC<span>.</span></a>
+
+            <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+                <a href="#home" class="active">Home</a>
+                <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#work">Work</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <a href="#contact" class="nav-cta">
+                LET'S TALK <i class="fa-solid fa-message"></i>
+            </a>
+
+            <button class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navLinks">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-particles" aria-hidden="true"></div>
+
+            <div class="container">
+                <div class="hero-content">
+
+                    <span class="hero-tag">
+                        <span>●</span> INDEPENDENT DEVELOPER. REAL RESULTS.
+                    </span>
+
+                    <h1 class="hero-title">
+                        YOUR IDEA.<br>
+                        I BUILD <span class="typing-text">WEB APPS.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        I build websites, powerful applications and digital
+                        experiences that help businesses move forward.
+                        No unnecessary complexity. Just great products.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#work" class="btn btn-primary">
+                            EXPLORE MY WORK <i class="fa-solid fa-arrow-right-long" style="color: rgb(14, 14, 15);"></i>
+                        </a>
+
+                        <a href="#about" class="btn btn-secondary">
+                            ABOUT ME <i class="fa-solid fa-arrow-right-long" style="color: #C8FF00;"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-bottom">
+                        <p>WEB DEVELOPMENT</p>
+                        <p>INTERACTIVE EXPERIENCES</p>
+                        <p>DIGITAL PRODUCTS</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- DEVELOPER TERMINAL -->
+        <section class="terminal-section reveal">
+
+            <div class="terminal-window">
+
+                <div class="terminal-header">
+
+                    <div class="terminal-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <p>aztec@developer: ~</p>
+                    <span class="terminal-status">● ONLINE</span>
+
+                </div>
+
+                <div class="terminal-body">
+
+                    <p><span class="terminal-green">➜</span> whoami</p>
+
+                    <h2>AZTEC <span class="terminal-green">/</span> FRONTEND DEVELOPER</h2>
+
+                    <p><span class="terminal-green">➜</span> cat skills.txt</p>
+
+                    <p class="terminal-output">
+                        JavaScript · HTML · CSS · Tailwind CSS · GSAP · WebGL
+                    </p>
+
+                    <p><span class="terminal-green">➜</span> ./current_status.sh</p>
+
+                    <p class="terminal-output">
+                        Building digital products. Learning. Shipping.
+                    </p>
+
+                    <p><span class="terminal-green">➜</span> <span class="terminal-cursor">█</span></p>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- MARQUEE -->
+        <div class="marquee" aria-label="Ideas to code to impact">
+            <div class="marquee-track">
+                <span>IDEAS → CODE → IMPACT ✳</span>
+                <span>BUILD SOMETHING DIFFERENT ✳</span>
+                <span>IDEAS → CODE → IMPACT ✳</span>
+                <span>BUILD SOMETHING DIFFERENT ✳</span>
+            </div>
+        </div>
+
+
+        <!-- ABOUT -->
+        <section class="about" id="about">
+
+            <div class="container">
+                <div class="about-grid">
+
+                    <div class="about-heading reveal">
+
+                        <span class="section-label">01 / ABOUT AZTEC</span>
+
+                        <h2>
+                            I MAKE
+                            <span class="accent">DIGITAL</span>
+                            THINGS
+                            THAT MATTER.
+                        </h2>
+
+                        <p class="about-text">
+                            AZTEC is my independent development brand,
+                            focused on turning ideas into functional
+                            digital products.
+
+                            From websites to interactive web applications,
+                            I focus on building things that solve
+                            actual problems.
+                        </p>
+
+                    </div>
+
+                    <div class="about-stats reveal">
+
+                        <div class="stats-grid">
+
+                            <div class="stat-card">
+                                <h3 class="stat-number" data-target="6">0</h3>
+                                <span>CORE SERVICES</span>
+                            </div>
+
+                            <div class="stat-card">
+                                <h3 class="stat-number" data-target="10" data-suffix="+">0</h3>
+                                <span>TECHNOLOGIES</span>
+                            </div>
+
+                            <div class="stat-card">
+                                <h3 class="stat-number" data-target="24" data-suffix="/7">0</h3>
+                                <span>BUILDING MINDSET</span>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SERVICES -->
+        <section class="services" id="services">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <div>
+                        <span class="section-label">02 / WHAT I BUILD</span>
+
+                        <h2>
+                            MY <span class="accent">SUPERPOWERS.</span>
+                        </h2>
+                    </div>
+
+                    <p>
+                        From the first line of code to the final product,
+                        I turn complicated ideas into useful software.
+                    </p>
+
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card reveal">
+                        <span class="service-number">01 /</span>
+                        <i class="fa-solid fa-code service-icon"></i>
+                        <h3>FRONTEND DEVELOPMENT</h3>
+                        <p>Modern frontend applications with responsive layouts, smooth animations and intuitive interfaces.</p>
+                        <span class="service-arrow">↗</span>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <span class="service-number">02 /</span>
+                        <i class="fa-solid fa-pen-ruler service-icon"></i>
+                        <h3>WEB DESIGN</h3>
+                        <p>Responsive, visually striking websites with modern layouts and intuitive user experiences.</p>
+                        <span class="service-arrow">↗</span>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <span class="service-number">03 /</span>
+                        <i class="fa-solid fa-chart-line service-icon"></i>
+                        <h3>INTERACTIVE EXPERIENCES</h3>
+                        <p>Interactive dashboards, creative interfaces and modern business websites.</p>
+                        <span class="service-arrow">↗</span>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <span class="service-number">04 /</span>
+                        <i class="fa-solid fa-plug service-icon"></i>
+                        <h3>API INTEGRATION</h3>
+                        <p>Seamless frontend integration with REST APIs and third-party services.</p>
+                        <span class="service-arrow">↗</span>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <span class="service-number">05 /</span>
+                        <i class="fa-solid fa-database service-icon"></i>
+                        <h3>WEB ANIMATIONS</h3>
+                        <p>Immersive scroll animations, micro-interactions and dynamic visual experiences.</p>
+                        <span class="service-arrow">↗</span>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <span class="service-number">06 /</span>
+                        <i class="fa-solid fa-brain service-icon"></i>
+                        <h3>PERFORMANCE OPTIMIZATION</h3>
+                        <p>Fast-loading, accessible and responsive websites optimized for modern devices.</p>
+                        <span class="service-arrow">↗</span>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PRICING -->
+        <section class="pricing" id="pricing">
+
+            <div class="container">
+
+                <div class="pricing-heading reveal">
+                    <span class="section-label">03 / TRANSPARENT PRICING</span>
+
+                    <h2>MY SERVICES<span class="accent">.</span></h2>
+
+                    <p>
+                        Clear starting prices. Every project is different,
+                        so the final quote depends on your requirements.
+                    </p>
+                </div>
+
+                <div class="pricing-grid">
+
+                    <article class="pricing-card featured reveal">
+                        <span class="pricing-number">01 / SAAS</span>
+                        <i class="fa-solid fa-cloud pricing-icon"></i>
+                        <h3>SAAS FRONTEND</h3>
+                        <p>Premium SaaS interfaces, responsive dashboards and polished user experiences.</p>
+                        <div class="pricing-bottom">
+                            <span>FROM $250</span>
+                            <a href="#contact">GET A QUOTE ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="pricing-card reveal">
+                        <span class="pricing-number">02 / DATA</span>
+                        <i class="fa-solid fa-database pricing-icon"></i>
+                        <h3>WEB ANIMATIONS</h3>
+                        <p>Custom GSAP animations, scroll effects and interactive web experiences.</p>
+                        <div class="pricing-bottom">
+                            <span>FROM $75</span>
+                            <a href="#contact">GET A QUOTE ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="pricing-card reveal">
+                        <span class="pricing-number">03 / FRONTEND</span>
+                        <i class="fa-solid fa-display pricing-icon"></i>
+                        <h3>FRONTEND DEVELOPMENT</h3>
+                        <p>Responsive websites, interactive interfaces and modern frontend experiences.</p>
+                        <div class="pricing-bottom">
+                            <span>FROM $100</span>
+                            <a href="#contact">GET A QUOTE ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="pricing-card reveal">
+                        <span class="pricing-number">04 / BACKEND</span>
+                        <i class="fa-solid fa-server pricing-icon"></i>
+                        <h3>CREATIVE DEVELOPMENT</h3>
+                        <p>Creative websites featuring advanced animations, interactions and modern visual design.</p>
+                        <div class="pricing-bottom">
+                            <span>FROM $100</span>
+                            <a href="#contact">GET A QUOTE ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="pricing-card reveal">
+                        <span class="pricing-number">05 / REVIEW</span>
+                        <i class="fa-solid fa-code-branch pricing-icon"></i>
+                        <h3>CODE REVIEW</h3>
+                        <p>Code quality checks, bug identification, security considerations and improvement suggestions.</p>
+                        <div class="pricing-bottom">
+                            <span>FROM $50</span>
+                            <a href="#contact">GET A QUOTE ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="pricing-card reveal">
+                        <span class="pricing-number">06 / MAINTENANCE</span>
+                        <i class="fa-solid fa-screwdriver-wrench pricing-icon"></i>
+                        <h3>CODE MAINTENANCE</h3>
+                        <p>Bug fixes, updates, performance improvements and application support.</p>
+                        <div class="pricing-bottom">
+                            <span>FROM $50</span>
+                            <a href="#contact">GET A QUOTE ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="pricing-card reveal">
+                        <span class="pricing-number">07 / UI</span>
+                        <i class="fa-solid fa-wand-magic-sparkles pricing-icon"></i>
+                        <h3>UI DESIGN</h3>
+                        <p>Modern layouts, interface design, user flows and polished digital experiences.</p>
+                        <div class="pricing-bottom">
+                            <span>FROM $50</span>
+                            <a href="#contact">GET A QUOTE ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="pricing-card reveal">
+                        <span class="pricing-number">08 / API</span>
+                        <i class="fa-solid fa-plug pricing-icon"></i>
+                        <h3>API INTEGRATION</h3>
+                        <p>Frontend connectivity with REST APIs, external services and dynamic data.</p>
+                        <div class="pricing-bottom">
+                            <span>FROM $75</span>
+                            <a href="#contact">GET A QUOTE ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="pricing-card reveal">
+                        <span class="pricing-number">09 / COMMERCE</span>
+                        <i class="fa-solid fa-cart-shopping pricing-icon"></i>
+                        <h3>E-COMMERCE DEVELOPMENT</h3>
+                        <p>Online stores, product management, shopping carts, checkout workflows and order management.</p>
+                        <div class="pricing-bottom">
+                            <span>FROM $150</span>
+                            <a href="#contact">GET A QUOTE ↗</a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="portfolio-note reveal">
+                    Prices are starting estimates in USD. Final quotes depend
+                    on project scope, features, integrations and delivery requirements.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section class="work" id="work">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <div>
+                        <span class="section-label">04 / SELECTED CONCEPTS</span>
+                        <h2>SOFTWARE THAT <span class="accent">WORKS.</span></h2>
+                    </div>
+
+                    <p>
+                        From the first visual impression to the details
+                        that make every interaction feel natural.
+                    </p>
+
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card reveal">
+                        <a href="https://example.com/saas-demo"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-image">
+
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=70"
+                                alt="SaaS analytics dashboard"
+                                width="900"
+                                height="600"
+                                loading="lazy"
+                                decoding="async">
+
+                            <span class="project-overlay">VIEW DEMO ↗</span>
+                        </a>
+
+                        <div class="project-info">
+                            <span class="project-type">01 / SAAS APPLICATION</span>
+                            <h3>ANALYTICS PLATFORM</h3>
+                            <p>A business dashboard concept with analytics, data management and reporting.</p>
+                            <div class="project-tags">
+                                <span>REACT</span>
+                                <span>NODE.JS</span>
+                                <span>MONGODB</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <a href="https://example.com/ecommerce-demo"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-image">
+
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=70"
+                                alt="E-commerce application"
+                                width="900"
+                                height="600"
+                                loading="lazy"
+                                decoding="async">
+
+                            <span class="project-overlay">VIEW DEMO ↗</span>
+                        </a>
+
+                        <div class="project-info">
+                            <span class="project-type">02 / E-COMMERCE</span>
+                            <h3>ONLINE COMMERCE SYSTEM</h3>
+                            <p>An online store concept with product management, shopping cart and checkout flows.</p>
+                            <div class="project-tags">
+                                <span>JAVASCRIPT</span>
+                                <span>EXPRESS</span>
+                                <span>DATABASE</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <a href="https://example.com/crm-demo"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-image">
+
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70"
+                                alt="CRM and business management dashboard"
+                                width="900"
+                                height="600"
+                                loading="lazy"
+                                decoding="async">
+
+                            <span class="project-overlay">VIEW DEMO ↗</span>
+                        </a>
+
+                        <div class="project-info">
+                            <span class="project-type">03 / BUSINESS SOFTWARE</span>
+                            <h3>MANAGEMENT SYSTEM</h3>
+                            <p>A business application concept for organizing customers, records and operations.</p>
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>PYTHON</span>
+                                <span>FASTAPI</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <a href="https://example.com/api-demo"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-image">
+
+                            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=70"
+                                alt="Backend server infrastructure"
+                                width="900"
+                                height="600"
+                                loading="lazy"
+                                decoding="async">
+
+                            <span class="project-overlay">VIEW DEMO ↗</span>
+                        </a>
+
+                        <div class="project-info">
+                            <span class="project-type">04 / CREATIVE FRONTEND</span>
+                            <h3>INTERACTIVE WEB EXPERIENCE</h3>
+                            <p>An interactive frontend concept featuring modern layouts and dynamic interfaces.</p>
+                            <div class="project-tags">
+                                <span>PYTHON</span>
+                                <span>REST API</span>
+                                <span>SQL</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="portfolio-note">
+                    These are concept demonstrations. Replace demo links
+                    and project details as your portfolio projects are completed.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- PROCESS -->
+        <section class="process">
+
+            <div class="container">
+
+                <span class="section-label">05 / MY WORKFLOW</span>
+
+                <h2>FOUR STEPS. <span>ONE RESULT.</span></h2>
+
+                <div class="process-grid">
+
+                    <article class="process-card reveal">
+                        <span>01 / DISCOVER</span>
+                        <h3>UNDERSTAND.</h3>
+                        <p>I understand your idea, requirements and the problem you want to solve.</p>
+                    </article>
+
+                    <article class="process-card reveal">
+                        <span>02 / PLAN</span>
+                        <h3>STRATEGIZE.</h3>
+                        <p>I plan the structure, technology and user experience.</p>
+                    </article>
+
+                    <article class="process-card reveal">
+                        <span>03 / BUILD</span>
+                        <h3>DEVELOP.</h3>
+                        <p>I write the code, connect systems and test the product.</p>
+                    </article>
+
+                    <article class="process-card reveal">
+                        <span>04 / LAUNCH</span>
+                        <h3>SHIP IT.</h3>
+                        <p>I prepare the product for deployment and real-world use.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="contact" id="contact">
+
+            <div class="container">
+
+                <div class="contact-grid">
+
+                    <div class="reveal">
+
+                        <span class="section-label">06 / YOUR MOVE</span>
+
+                        <h2 class="contact-heading">
+                            GOT AN <span class="accent">IDEA?</span>
+                            LET'S BUILD IT.
+                        </h2>
+
+                        <p>
+                            Have a project in mind? Tell me what you're
+                            planning. Let's turn that idea into something real.
+                        </p>
+
+                        <div class="contact-details">
+
+                            <p>START A CONVERSATION:</p>
+
+                            <a href="mailto:hello@aztec354@gmail.com">
+                                hello@mehmoodjawad28@gmail.com
+                                <i class="fa-solid fa-square-envelope"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="reveal">
+
+                        <!-- Replace YOUR_FORM_ID with your Formspree ID -->
+                        <form id="contactForm"
+    class="contact-form"
+    action="https://formspree.io/f/xdeevvbj"
+    method="POST">
+
+                            <input
+                                type="text"
+                                name="name"
+                                placeholder="YOUR NAME"
+                                autocomplete="name"
+                                required>
+
+                            <input
+                                type="email"
+                                name="email"
+                                placeholder="YOUR EMAIL"
+                                autocomplete="email"
+                                required>
+
+                            <textarea
+                                name="message"
+                                placeholder="TELL ME ABOUT YOUR PROJECT"
+                                rows="5"
+                                required></textarea>
+
+                            <button type="submit" class="btn btn-primary">
+    SEND MESSAGE
+    <i class="fa-solid fa-paper-plane"></i>
+</button>
+
+<p id="formStatus" role="status" aria-live="polite"></p>
+
+                        </form>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <a href="#home" class="footer-logo">
+                    AZTEC<span class="accent">.</span>
+                </a>
+
+                <p>BUILT DIFFERENT. BUILT TO WORK.</p>
+
+                <div class="footer-links">
+                    <a href="#home">HOME</a>
+                    <a href="#services">SERVICES</a>
+                    <a href="#pricing">PRICING</a>
+                    <a href="#work">WORK</a>
+                    <a href="#contact">CONTACT</a>
+                </div>
+
+                <p>
+                    © <span id="year">2026</span> AZTEC. ALL RIGHTS RESERVED.
+                </p>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Animation libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/ScrollTrigger.min.js"></script>
+
+    <!-- Your JavaScript must load last -->
+    <script src="index.js"></script>
+
+</body>
+</html>
